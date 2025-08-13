@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <title>Salon Beauté - Contact</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&family=Playfair+Display:wght@500&family=Work+Sans&display=swap" rel="stylesheet">
+
+    <!-- Icons & Bootstrap -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Animations & Styles -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <div class="container-fluid bg-light sticky-top p-0">
+        <nav class="navbar navbar-expand-lg navbar-light p-0">
+            <a href="index.html" class="navbar-brand bg-primary py-2 px-5 me-0">
+                <h1 class="mb-1"><i class="bi bi-scissors"></i>Salon Beauté</h1>
+            </a>
+            <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse p-3" id="navbarCollapse">
+                <div class="navbar-nav mx-auto">
+                    <a href="index.html" class="nav-item nav-link">Accueil</a>
+                    <a href="gallery.html" class="nav-item nav-link">Galerie</a>
+                    <a href="contact.html" class="nav-item nav-link active">Contact</a>
+                </div>
+                <div class="d-flex">
+                    <a class="btn btn-primary btn-sm-square me-3" href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a class="btn btn-primary btn-sm-square me-3" href="#"><i class="fab fa-instagram"></i></a>
+                    <a class="btn btn-primary btn-sm-square" href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <div class="container-fluid bg-light page-header py-5 mb-5">
+        <div class="container text-center py-5">
+            <h1 class="display-1 animated slideInLeft">Contact</h1>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb justify-content-center animated slideInLeft mb-0">
+                    <li class="breadcrumb-item"><a class="text-primary" href="index.html">Accueil</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Contact</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <div class="container-fluid py-5">
+        <div class="container">
+            <div class="row g-5">
+                <!-- Infos -->
+                <div class="col-lg-5 wow fadeIn" data-wow-delay="0.1s">
+                    <h2 class="font-dancing-script text-primary mb-4">Restons en contact</h2>
+                    <p>Nous sommes là pour répondre à toutes vos questions et demandes.</p>
+                    <p><i class="fa fa-map-marker-alt text-primary me-2"></i>123 Avenue Beauté, Libreville, Gabon</p>
+                    <p><i class="fa fa-phone-alt text-primary me-2"></i>+241 01 23 45 67</p>
+                    <p><i class="fa fa-envelope text-primary me-2"></i>contact@salonbeaute.com</p>
+                </div>
+
+                <!-- Formulaire -->
+                <div class="col-lg-7 wow fadeIn" data-wow-delay="0.3s">
+                    <form id="contactForm">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <input type="text" class="form-control" placeholder="Votre nom" required>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="email" class="form-control" placeholder="Votre email" required>
+                            </div>
+                            <div class="col-12">
+                                <input type="text" class="form-control" placeholder="Objet" required>
+                            </div>
+                            <div class="col-12">
+                                <textarea class="form-control" placeholder="Votre message" style="height: 150px" required></textarea>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-primary w-100 py-3">Envoyer</button>
+                            </div>
+                        </div>
+                        <div class="mt-3" id="formMessage"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="container-fluid footer bg-dark text-white-50 py-4">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-6">
+                    <h1 class="display-5 text-primary mb-0"><i class="bi bi-scissors"></i>Salon Beauté</h1>
+                    <p>Votre espace beauté pour coiffures, couleurs et soins personnalisés.</p>
+                    <p class="mb-2"><i class="fa fa-map-marker-alt me-2"></i>123 Avenue Beauté, Libreville</p>
+                    <p class="mb-2"><i class="fa fa-phone-alt me-2"></i>+241 01 23 45 67</p>
+                    <p><i class="fa fa-envelope me-2"></i>contact@salonbeaute.com</p>
+                </div>
+                <div class="col-lg-6">
+                    <h5 class="text-primary mb-3">Newsletter</h5>
+                    <div class="position-relative w-100 mb-2">
+                        <input class="form-control bg-secondary border-0 w-100 ps-3 pe-5" type="text" placeholder="Votre email" style="height: 50px;">
+                        <button type="button" class="btn shadow-none position-absolute top-0 end-0 mt-1 me-1">
+                            <i class="fa fa-paper-plane text-primary fs-4"></i>
+                        </button>
+                    </div>
+                    <p class="mb-0">Inscrivez-vous pour recevoir nos offres.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+    <!-- JS -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="js/main.js"></script>
+
+    <!-- Script simple -->
+    <script>
+        $("#contactForm").on("submit", function (e) {
+            e.preventDefault();
+            $("#formMessage").html('<div class="alert alert-success">Merci, votre message a été envoyé !</div>');
+            $(this).trigger("reset");
+        });
+    </script>
+</body>
+</html>
